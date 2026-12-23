@@ -1,4 +1,5 @@
 <script setup lang="ts">
+defineOptions({ name: 'ApexChartTooltip' })
 const props = defineProps<{
   text: string,
   data: string
