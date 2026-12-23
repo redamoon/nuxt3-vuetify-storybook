@@ -22,9 +22,9 @@ const props = withDefaults(defineProps<{
   centerAffix?: boolean
   clearable?: boolean
   flat?: boolean
-  prependIcon?: any
-  prependInnerIcon?: any
-  clearIcon?: any
+  prependIcon?: string
+  prependInnerIcon?: string
+  clearIcon?: string
   validationValue?: string,
   maskPattern: string,
   fieldType: 'date' | 'phone' | 'recurring' | 'recurringTime' | 'none',

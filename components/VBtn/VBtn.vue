@@ -12,7 +12,7 @@ defineProps<{
   disabled?: boolean
   height?: string | number
   href?: string
-  icon?: any
+  icon?: string
   loading?: string | boolean
 }>()
 const emits = defineEmits<{

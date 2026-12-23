@@ -1,7 +1,5 @@
 <script setup lang="ts">
 import { ref } from 'vue'
-const showContents = ref(false)
-const tabsWindow = ref(null)
 const tabs = ref(null)
 const tabsWindow2 = ref(null)
 </script>
