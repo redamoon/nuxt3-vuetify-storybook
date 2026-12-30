@@ -4,6 +4,8 @@ Look at the [Nuxt 3 documentation](https://nuxt.com/docs/getting-started/introdu
 
 ## Setup
 
+This project requires **Node.js 26.15.1** (Active LTS). The version is pinned in `.nvmrc` and `.node-version` (Cloudflare Pages reads both).
+
 Make sure to install the dependencies:
 
 ```bash
