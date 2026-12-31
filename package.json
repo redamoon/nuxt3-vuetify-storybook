@@ -55,6 +55,7 @@
   "overrides": {
     "@typescript-eslint/eslint-plugin": "$@typescript-eslint/eslint-plugin",
     "@typescript-eslint/parser": "$@typescript-eslint/parser",
+    "glob@14": "15.0.20",
     "minimatch@9": "11.0.31",
     "minimatch@10": "11.0.31",
     "readdir-glob": "4.0.1",
