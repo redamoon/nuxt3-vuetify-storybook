@@ -41,22 +41,20 @@ jobs:
         run: npm run build
       - name: Build Storybook
         run: npm run build-storybook
-      - name: Check VMaskTextField documentation
+      - name: Check VMaskTextField documentation permalinks
         run: |
           node <<'NODE'
           const { entries } = require('./storybook-static/index.json');
-          const legacyId = 'components-vmasktextfield--documentation';
-          const docs = Object.values(entries).find(
-            entry => entry.type === 'docs' && entry.title === 'Components/VMaskTextField'
-          );
-          if (!docs) {
-            console.error('Missing VMaskTextField documentation');
-            process.exit(1);
-          }
-          console.log('VMaskTextField documentation:', docs.id);
-          // The older article links to a different ID; keep this visible without
-          // blocking unrelated changes until the article link is addressed.
-          if (!entries[legacyId]) {
-            console.log('::warning::Legacy Storybook article link is missing: ' + legacyId + '; current ID: ' + docs.id);
+          const ids = [
+            'components-vmasktextfield--documentation',
+            'components-vmasktextfield--docs'
+          ];
+          for (const id of ids) {
+            if (entries[id]?.type !== 'docs' || entries[id]?.title !== 'Components/VMaskTextField') {
+              console.error('Missing VMaskTextField documentation permalink:', id);
+              process.exitCode = 1;
+            } else {
+              console.log('Verified documentation permalink:', id);
+            }
           }
           NODE
